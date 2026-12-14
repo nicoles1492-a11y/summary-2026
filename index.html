@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סיכום שנת 2026 ביחידה</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a newsletter. One narrow column: masthead, the video, four numbers, ten small event cards, a thank-you. */
+:root{
+  --ink:#0B2A5B; --blue:#1F6FD9; --sky:#DCEBFA; --green:#7DBE3A; --paper:#EEF4FB; --card:#FFFFFF; --line:#C9DAEE; --muted:#4B6384;
+  --display:"Heebo","Arial Hebrew","Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--display);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+.mail{max-width:760px;margin:0 auto;background:var(--card);box-shadow:0 0 0 1px var(--line)}
+.pad{padding:28px 28px}
+
+/* masthead */
+.mast{background:var(--ink);color:#fff;padding:30px 28px 18px;position:relative;overflow:hidden}
+.mast:after{content:"";position:absolute;inset-inline-start:-80px;bottom:-120px;width:300px;height:300px;border-radius:50%;background:var(--blue);opacity:.35}
+.mast .org{font-size:14px;color:#B9CCE8;font-weight:500}
+.mast h1{font-size:clamp(34px,7vw,52px);font-weight:900;margin-top:8px;position:relative;z-index:1}
+.mast h1 em{font-style:normal;color:#7FC0FF}
+.mast p{margin-top:8px;color:#CFE0F7;position:relative;z-index:1}
+.mast .bar{display:none}@media(min-width:900px){.dgrid{gap:22px!important}.dgrid .dc{padding:26px 30px!important;border-radius:20px!important;box-shadow:0 6px 24px rgba(10,42,94,.08)}.dgrid .dc h4{font-size:20px!important;margin-bottom:2px}.dgrid .dc>p{font-size:14px!important;margin-bottom:12px!important}.dgrid .br{grid-template-columns:128px 1fr 64px!important;gap:14px!important;margin:14px 0!important;font-size:16px!important;font-weight:600}.dgrid .br b{font-size:18px!important;font-weight:800;color:#0A2A5E;text-align:start}.dgrid .bt{height:14px!important;border-radius:99px!important;background:#E3EEFB!important;overflow:hidden}.dgrid .bt i{border-radius:99px!important;background:linear-gradient(90deg,#2DB4FC,#1F6FD9)!important}p.fc{display:grid!important;grid-template-columns:1fr 1fr;column-gap:36px;align-items:start;padding:26px 30px!important;border-radius:20px!important;text-align:start!important}p.fc>span:nth-child(1){grid-column:1;grid-row:1;text-align:center;font-size:18px!important}p.fc>span:nth-child(2){grid-column:1;grid-row:2}p.fc>span:nth-child(3){grid-column:2;grid-row:1;margin:0 0 8px!important;text-align:center;font-size:18px!important}p.fc>span:nth-child(4){grid-column:2;grid-row:2}p.fc>span:nth-child(2n){flex-direction:column;flex-wrap:nowrap!important;gap:8px!important}p.fc>span:nth-child(2n)>span{display:flex;justify-content:space-between;align-items:center;gap:12px;border-radius:14px!important;padding:10px 18px!important;font-size:16px!important;white-space:normal!important}p.fc>span:nth-child(2n)>span b:last-child{font-size:18px}}@media(max-width:520px){.film{padding:6px 0 18px!important}.vbox{border-radius:0!important;box-shadow:0 -3px 0 #7FC0FF,0 3px 0 #7FC0FF!important}.vbox video{width:100%!important;display:block}.lb{padding:0!important}.lb #lbv{width:100vw!important;max-width:100vw!important;max-height:84vh!important;border-radius:0!important}.mosaic .vt video{width:100%!important;object-fit:contain}}@media(max-width:520px){.mast{padding:28px 16px 18px!important}.mast .org{font-size:16px!important;font-weight:700}.mast h1{font-size:64px!important;line-height:1.05;margin-top:8px!important}.mast p{font-size:18px!important;margin-top:8px!important}}
+
+/* video */
+.film{background:var(--ink);padding:6px 14px 26px}
+.vbox{background:#000;border-radius:16px;overflow:hidden;position:relative;box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 0 3px rgba(127,192,255,.4)}
+.playbig{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:0;background:linear-gradient(180deg,rgba(8,30,68,.05),rgba(8,30,68,.35));z-index:2;cursor:pointer}
+.playbig i{width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 28px rgba(0,0,0,.4);transition:transform .2s}
+.playbig i:after{content:"";width:30px;height:34px;background:var(--blue);clip-path:polygon(0 0,100% 50%,0 100%);margin-left:6px}
+.playbig:hover i{transform:scale(1.08)}
+.playbig b{color:#fff;font-size:17px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.playbig.gone{display:none}.playbig.end{background:transparent}.playbig.end b{display:block}
+.vbox video{width:100%;background:#000}
+.mast{padding:20px 22px 12px!important}.mast h1{font-size:clamp(30px,6vw,42px)!important;margin-top:4px!important}.mast p{margin-top:4px!important;font-size:15px}.film{padding:0 0 22px!important}.vbox{border-radius:0!important;box-shadow:none!important}.playbig i{width:124px!important;height:124px!important}.playbig i:after{width:42px!important;height:48px!important;margin-left:9px!important}.playbig b{font-size:clamp(19px,4.6vw,26px)!important;font-weight:800!important}.playbig{background:linear-gradient(180deg,rgba(8,30,68,.15),rgba(8,30,68,.5))!important}.playbig.end{background:linear-gradient(180deg,rgba(8,30,68,.15),rgba(8,30,68,.5))!important}@media(max-width:520px){.playbig i{width:96px!important;height:96px!important}.playbig i:after{width:34px!important;height:38px!important;margin-left:7px!important}}.cap{font-size:13px;color:var(--muted);margin-top:6px}
+
+/* numbers */
+h2{font-size:22px;font-weight:900}
+.sec{padding:22px 28px 6px}
+.sec .sub{color:var(--muted);font-size:14px;margin-top:2px}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.num{background:var(--ink);color:#fff;border-radius:14px;padding:14px 16px;position:relative;overflow:hidden}
+.num:before{display:none!important;content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:5px;background:#3FA9F5}
+.num:nth-child(even):before{background:#3FA9F5}
+.num b{display:block;font-size:clamp(34px,8vw,46px);font-weight:900;line-height:1.05;font-variant-numeric:tabular-nums}
+.num span{font-size:14px;color:#CFE0F7}
+.fc{margin-top:10px;background:var(--sky);border-radius:12px;padding:10px 14px;font-size:15px}
+.src{font-size:12px;color:var(--muted);margin-top:10px}
+
+/* events */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.ev{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:start;display:flex;flex-direction:column;padding:0}
+.ev .th{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sky)}
+.ev .th img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.ev:hover .th img{transform:scale(1.04)}
+.ev .n{position:absolute;inset-inline-end:8px;bottom:8px;background:rgba(11,42,91,.85);color:#fff;font-size:12px;font-weight:700;padding:1px 9px;border-radius:99px}
+.ev .tx{padding:9px 12px 12px}
+.tag{font-size:12px;font-weight:700;color:var(--blue)}
+.ev h3{font-size:16px;font-weight:700;margin-top:1px}
+.clips{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
+.clips{align-items:start}
+.clips .vbox{border-radius:12px}
+.clips .vbox video{aspect-ratio:16/9;object-fit:contain}
+
+/* thanks */
+.thanks{background:linear-gradient(180deg,var(--sky),#fff);margin-top:22px;padding:30px 28px 34px;text-align:center}
+.thanks h2{font-size:clamp(34px,8vw,52px);font-weight:900}
+.thanks h2 em{font-style:normal;color:var(--blue)}
+.thanks p{margin-top:6px;font-size:19px;font-weight:500}
+.team{margin:18px auto 0;border-radius:14px;overflow:hidden;cursor:zoom-in;max-width:620px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:16px}
+.pills span{background:#fff;border:1px solid var(--line);padding:3px 12px;border-radius:99px;font-size:14px;font-weight:500}
+.foot{background:var(--ink);color:#B9CCE8;text-align:center;font-size:13px;padding:16px}
+.foot b{color:#fff;font-size:15px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,14,32,.94);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.open{display:flex}
+.lb img{max-height:86vh;max-width:min(94vw,1200px);width:auto;border-radius:10px;object-fit:contain}
+.lb p{position:absolute;bottom:14px;inset-inline:0;text-align:center;color:#fff;font-size:15px;padding:0 60px}
+.lb button{position:absolute;background:rgba(255,255,255,.14);border:0;color:#fff;width:46px;height:46px;border-radius:50%;font-size:24px;line-height:1}
+.lb .x{top:14px;inset-inline-end:14px}.lb .nx{top:50%;inset-inline-start:14px}.lb .pv{top:50%;inset-inline-end:14px}.lb .nx,.lb .pv{width:58px;height:58px;margin-top:-29px;font-size:42px;line-height:54px;padding:0 0 4px;background:rgba(255,255,255,.95);color:#0A2A5E;box-shadow:0 4px 18px rgba(0,0,0,.45);z-index:2}.lb .nx:hover,.lb .pv:hover{background:#7FC0FF}@media(max-width:520px){.lb .nx,.lb .pv{width:50px;height:50px;margin-top:-25px;font-size:36px;line-height:46px}}
+@media (max-width:520px){.pad,.sec,.film,.mast,.thanks{padding-inline:16px}.grid,.clips{gap:8px}.ev h3{font-size:15px}}
+@media (prefers-reduced-motion:reduce){.ev .th img{transition:none}}
+
+.where{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.where button{background:none;border:0;padding:0;text-align:center;font:inherit;color:var(--ink)}
+.where .c{width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 2px 8px rgba(11,42,91,.25);background:var(--sky)}
+.where img{width:100%;height:100%;object-fit:cover}
+.where span{display:block;font-size:12.5px;font-weight:700;margin-top:5px;line-height:1.2}
+.mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.mosaic button{padding:0;border:0;border-radius:10px;overflow:hidden;aspect-ratio:1;background:var(--sky)}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.ush{margin-top:22px;text-align:right;font-weight:900;font-size:20px;color:var(--ink)}.ush+.usef{margin-top:10px}
+.media{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.media button{padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:1;background:#fff}
+.media img{width:100%;height:100%;object-fit:cover;object-position:top}
+@media (max-width:520px){#media .nl{order:-1}.where{grid-template-columns:repeat(3,1fr)}.media{grid-template-columns:repeat(2,1fr)}}
+.grid .ev:last-child:nth-child(odd){grid-column:1/-1}.grid .ev:last-child:nth-child(odd) .th{aspect-ratio:21/9}
+.media{grid-template-columns:repeat(4,1fr)!important}@media (max-width:520px){.media{grid-template-columns:repeat(2,1fr)!important}}
+.grid .hid{display:none}.grid.open .hid{display:flex}.more{display:block;margin:12px auto 0;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:9px 22px;font:700 14px/1 inherit;font-family:inherit}
+.grid{grid-template-columns:repeat(3,1fr)!important;gap:8px!important}.grid .ev .th{aspect-ratio:4/3!important}.grid .ev h3{font-size:12.5px!important;line-height:1.25}.grid .ev .tag{font-size:10.5px!important}.grid .ev:last-child:nth-child(odd){grid-column:auto}.grid .ev:last-child:nth-child(odd) .th{aspect-ratio:4/3!important}@media (max-width:520px){.grid{grid-template-columns:repeat(2,1fr)!important}}.mosaic{grid-template-columns:repeat(5,1fr)!important;gap:4px!important}@media (max-width:520px){.mosaic{grid-template-columns:repeat(4,1fr)!important}}
+.fcbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:14px;display:flex;flex-direction:column;gap:12px}.fcrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.fcrow b{color:var(--ink);font-size:14px;margin-inline-end:6px;width:100%}.fcrow span{background:var(--sky);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px}
+.mosaic .hid{display:none}.mosaic.open .hid{display:block}.dgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}.dc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}.dc:not(.tw){display:flex;flex-direction:column}.dc .br{flex:1;margin:0;min-height:30px}.num b[dir=ltr]{text-align:right}.dc.tw{background:none;border:0;padding:0}.dc.tw .nums{margin-top:0}.dc.wide{grid-column:1/-1}.dc h4{margin:0;font-size:15px;color:var(--ink)}.dc p{margin:2px 0 10px;font-size:12px;color:var(--muted)}.br{display:grid;grid-template-columns:82px 1fr auto;gap:8px;align-items:center;margin:7px 0;font-size:13px;color:var(--ink)}.bt{background:var(--sky);border-radius:99px;height:10px;overflow:hidden}.bt i{display:block;height:100%;background:#7FC0FF;border-radius:99px}.br b{font-size:13px}.br{grid-template-columns:108px 1fr auto!important;gap:6px!important}.bn{white-space:nowrap}.tr{display:flex;gap:10px}.tr div{flex:1;background:var(--sky);border-radius:12px;padding:10px;text-align:center}.tr b{display:block;font-size:26px;color:var(--ink)}.tr span{font-size:13px;color:var(--ink)}@media(max-width:520px){.dgrid{grid-template-columns:1fr}}.arts .hid{display:none}.arts.open .hid{display:flex}.arts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}.art{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink)}.art .ao{align-self:flex-start;background:var(--ink);color:#fff;border-radius:99px;padding:3px 11px;font-size:12px;font-weight:700}.art b{font-size:14px;line-height:1.35;flex:1}.art em{font-style:normal;color:var(--blue);font-size:13px;font-weight:700}.art:hover{border-color:#2DB4FC}@media(max-width:520px){.arts{grid-template-columns:1fr}}.arts{gap:6px!important;margin-top:8px!important;grid-template-columns:repeat(2,1fr)!important}.art{flex-direction:row!important;align-items:center;gap:8px!important;padding:7px 10px!important;border-radius:10px!important}.art .ao{flex:none;padding:2px 8px!important;font-size:11px!important}.art b{font-size:12.5px!important;line-height:1.3!important;font-weight:600!important}.art em{display:none}@media(max-width:520px){.arts{grid-template-columns:1fr!important}}.media .mc{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:0;background:none;padding:0;text-align:right;font-family:inherit;aspect-ratio:auto!important;overflow:visible!important;cursor:pointer}.media .mc .c{border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:1;background:#fff}.media .mc .c img{width:100%;height:100%;object-fit:cover;object-position:top}.media .mc span{font-size:12px;line-height:1.3;padding:6px 2px 0;color:var(--ink)}.media .mc span i{display:block;font-style:normal;font-weight:700;color:var(--blue);font-size:12px}.media a.mc:hover .c{border-color:#2DB4FC}.alinks{font-size:12px;line-height:1.9;color:var(--muted);margin-top:8px}.alinks b{color:var(--ink)}.alinks a{color:var(--blue);text-decoration:none;white-space:nowrap}.alinks a:hover{text-decoration:underline}.alist{display:none;flex-direction:column;gap:5px;margin-top:10px}.alist.open{display:flex}.alist a{font-size:13px;color:var(--blue);text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 12px}.alist a:hover{border-color:#2DB4FC}.grid{align-items:stretch}.grid .ev{height:100%}.grid .ev .tx{flex:1}.grid .ev .tag{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.grid .ev h3{display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3!important;min-height:2.6em}.alist{display:none;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:12px}.alist.open{display:grid}@media(min-width:521px){.alist{grid-template-columns:repeat(3,1fr)}}.alist .ac{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink)}.alist .ac .th{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sky)}.alist .ac .th img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.alist .ac:hover .th img{transform:scale(1.04)}.alist .ac .ao{position:absolute;inset-inline-start:8px;top:8px;background:rgba(11,42,91,.9);color:#fff;border-radius:99px;padding:2px 10px;font-size:11px;font-weight:700}.alist .ac .tx{padding:9px 12px 11px;display:flex;flex-direction:column;gap:4px;flex:1}.alist .ac b{font-size:13px;line-height:1.3;font-weight:700;min-height:2.6em}.alist .ac em{font-style:normal;color:var(--blue);font-weight:700;font-size:12px}.alist .ac:hover{border-color:#2DB4FC}.src.one{font-size:min(11px,2.7vw);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:8px}.endimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;display:none}.endimg.show{display:block}.tovid{position:fixed;inset-inline-start:50%;transform:translateX(50%);bottom:72px;z-index:50;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:11px 22px;font:700 15px/1 inherit;font-family:inherit;box-shadow:0 6px 20px rgba(0,0,0,.3);display:none;cursor:pointer}.tovid.show{display:block}.evh{margin:22px 0 4px;font-size:17px;color:var(--ink)}.mosaic{grid-template-columns:repeat(6,1fr)!important;gap:3px!important;margin-top:12px}.mosaic button{border-radius:6px!important}@media (max-width:520px){.mosaic{grid-template-columns:repeat(5,1fr)!important}}
+.fcrow.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.fcrow.pg span{display:flex;align-items:center;justify-content:center;text-align:center;border-radius:14px;padding:7px 8px;font-size:13px;line-height:1.25;min-height:38px}@media(max-width:520px){.fcrow.pg span{font-size:12px;padding:6px 5px}}
+.mosaic .vt{grid-column:3/5;grid-row:2/4;aspect-ratio:auto!important;position:relative}.mosaic .vt:after{content:"";position:absolute;inset:50% auto auto 50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6l10 6-10 6z' fill='%231F6FD9'/%3E%3C/svg%3E") center/60% no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+@media(max-width:520px){.mosaic .vt{grid-column:2/4;grid-row:3/5}}.dc.wide.tw{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}.dc.wide.tw .num{background:var(--ink);color:#fff}.dc.wide.tw .num span{color:#CFE0F7}
+.film{padding:10px 14px 24px!important}.vbox{border-radius:14px!important;box-shadow:0 0 0 3px #7FC0FF!important}
+.mast{text-align:center}.sec h2,.sec .sub,.evh,.ush{text-align:center}
+@media(min-width:900px){.mail{max-width:860px}.film{padding:12px 18px 28px!important}}
+</style>
+</head>
+<body>
+<article class="mail">
+
+<header class="mast">
+  <img src="img/logo.png" alt="הסוכנות היהודית לארץ ישראל" style="display:block;margin:0 auto 10px;width:min(130px,34vw);height:auto;position:relative;z-index:1">
+  <h1>סיכום <em>2026</em></h1>
+  <p>שנה של עלייה, קליטה, עשייה וחיבור.</p>
+  
+</header>
+
+<section class="film">
+  <div class="vbox"><video id="mainv" controls preload="metadata" playsinline poster="img/summary-poster-v10.jpg" src="vid/summary-v12.mp4"></video><img id="endimg" class="endimg" src="img/summary-poster-v10.jpg" alt=""><button type="button" class="playbig" id="playbig" aria-label="הפעלת הסרטון"><i></i><b>צפו בסרטון הסיכום</b></button></div>
+  <p style="margin:10px 0 0;text-align:center;font-size:13px"><a href="https://www.youtube.com/watch?v=y4Uk7c1oa0s" target="_blank" rel="noopener" style="color:#BFE0FF;text-decoration:underline">אפשר לצפות בסרטון גם ביוטיוב</a></p>
+</section>
+
+<section class="sec">
+  <h2 style="text-align:center">עלייה 2026 בקצרה</h2>
+  <p class="sub" style="text-align:center">נתוני משרד העלייה והקליטה והסוכנות, שנת 2026</p>
+  <div class="nums">
+    <div class="num"><b dir="ltr">21,354</b><span>עולים הגיעו לישראל מתחילת השנה</span></div>
+    <div class="num"><b>81,298</b><span>עולים מאז 7 באוקטובר 2023</span></div>
+  </div>
+  <div class="dgrid">
+<div class="dc"><h4>מדינות מובילות השנה</h4><p>מתחילת 2026, מספר העולים</p><div class="br"><span class="bn">רוסיה</span><span class="bt"><i style="width:100.0%"></i></span><b>5,210</b></div><div class="br"><span class="bn">צרפת</span><span class="bt"><i style="width:84.9%"></i></span><b>4,423</b></div><div class="br"><span class="bn">ארה"ב</span><span class="bt"><i style="width:64.5%"></i></span><b>3,358</b></div><div class="br"><span class="bn">בריטניה</span><span class="bt"><i style="width:20.3%"></i></span><b>1,056</b></div></div>
+<div class="dc"><h4>ערים מובילות בקליטה</h4><p>מתחילת 2026, מספר העולים בכל עיר</p><div class="br"><span class="bn">תל אביב-יפו</span><span class="bt"><i style="width:100.0%"></i></span><b>2,629</b></div><div class="br"><span class="bn">נתניה</span><span class="bt"><i style="width:80.4%"></i></span><b>2,115</b></div><div class="br"><span class="bn">ירושלים</span><span class="bt"><i style="width:79.9%"></i></span><b>2,100</b></div><div class="br"><span class="bn">חיפה</span><span class="bt"><i style="width:53.5%"></i></span><b>1,407</b></div></div>
+
+
+
+  </div>
+  <div class="nums">
+    <div class="num"><b dir="ltr">100+</b><span>תוכניות ומסלולים בכל הארץ</span></div>
+    <div class="num"><b>36%</b><span>מהעולים הם צעירים בני 18 עד 35</span></div>
+  </div>
+  <p class="fc" style="background:#E6F2FE;color:var(--ink);border-radius:14px;padding:14px 18px;text-align:center"><span style="display:block;text-align:center;font-weight:800;font-size:15px;color:#0A2A5E;margin:0 0 8px">הערים המובילות מתחילת 2026</span><span style="display:block;text-align:center;font-size:16px;line-height:1.6;color:#0A2A5E">תל אביב-יפו מובילה בקליטה, ואחריה <span style="white-space:nowrap">נתניה וירושלים.</span></span><span style="display:block;text-align:center;font-weight:800;font-size:15px;color:#0A2A5E;margin:16px 0 8px">המדינות המובילות מתחילת 2026</span><span style="display:block;text-align:center;font-size:16px;line-height:1.6;color:#0A2A5E">רוסיה מובילה את העלייה, ואחריה <span style="white-space:nowrap">צרפת וארה"ב.</span></span></p>
+  <p style="margin:8px 0 0;font-size:11px;line-height:1.4;color:var(--muted);text-align:center">מקור נתוני העלייה: משרד העלייה והקליטה והסוכנות היהודית, מתחילת 2026. הנתונים מעודכנים לתאריך 12.12.26.</p>
+</section>
+
+
+
+<section class="sec">
+  <h2>מה עשינו השנה</h2>
+  <p class="sub">רגעים מהשנה, ומתחתיהם תוכניות, אירועים ופרויקטים.</p>
+  <style>.mosaic{grid-template-columns:repeat(7,1fr)!important;gap:4px!important}.mosaic button{aspect-ratio:4/3!important}.mosaic .vt{grid-column:2/7!important;grid-row:2/7!important;aspect-ratio:auto!important}.mosaic.open .hid,.mosaic.open .hm{display:block}@media(max-width:520px){.mosaic{grid-template-columns:repeat(5,1fr)!important}.mosaic .vt{grid-column:2/5!important;grid-row:2/5!important}.mosaic:not(.open) .hm{display:none}}</style>
+<style>.mosaic.vplay>*:not(.vt){display:none!important}.mosaic.vplay+.more{display:none!important}.mosaic .vt.playing:after{display:none!important}.mosaic.vplay .vt{grid-column:1/-1!important;grid-row:auto!important;aspect-ratio:16/9!important}</style>
+<div class="mosaic" id="mosaic"></div>
+  <h3 class="evh">תוכניות, אירועים ופרויקטים</h3>
+  <div class="grid" id="grid"></div>
+  
+</section>
+
+
+<section class="sec">
+  <h2>במדיה</h2>
+  <p class="sub">העלייה בכותרות: כתבות, תוכניות ורשתות חברתיות</p>
+  
+  <div class="media" id="media"></div>
+  <div class="ush">עדכונים חמים</div>
+  <div class="media usef"><a class="mc" href="https://www.aliyapp.org/feed" target="_blank" rel="noopener"><div class="c"><img src="img/aliyapp2.jpg" alt="" style="object-position:center"></div><span><i>להצטרף לקהילה של ALIYAPP</i>עולים ומתנדבים ישראלים ‹</span></a><a class="mc" href="https://www.aliyapp.org/" target="_blank" rel="noopener"><div class="c"><img src="img/aliyapp3.jpg" alt="" style="object-position:85% center"></div><span><i>הורדה, הרשמה והיכרות</i>ALIYAPP ‹</span></a><a class="mc" href="https://www.jewishagency.org/aliyah/" target="_blank" rel="noopener"><div class="c"><img src="img/gac.jpg" alt="" style="object-position:center"></div><span><i>עדכונים באתר שלנו</i>הרשמה ועוד ‹</span></a><a class="mc" href="https://www.jewishagency.org/global-aliyah-center/" target="_blank" rel="noopener"><div class="c"><img src="img/reg.jpg" alt="" style="object-position:center"></div><span><i>צרו קשר עם מרכז שירות העלייה</i>אנחנו כאן לעזור בכל אתגר בדרך לעלייה ‹</span></a></div>
+</section>
+
+<section class="thanks">
+  <h2>הכל <em>בזכותכם</em></h2>
+  <p>תודה לכולם על העשייה המשמעותית.</p>
+  <div class="team" data-set="team"><img src="img/shana.jpg" alt="צוות היחידה כולו בתצלום ראש השנה" loading="lazy"></div>
+</section>
+
+<footer class="foot"><img src="img/logo.png" alt="הסוכנות היהודית לארץ ישראל" style="display:block;margin:0 auto 10px;width:min(115px,30vw);height:auto">סיכום שנת 2026 · עלייה וקליטה</footer>
+</article>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="תצוגת תמונה">
+  <button class="x" id="lbx" aria-label="סגירה">×</button>
+  <button class="nx" id="lbn" aria-label="הבאה">‹</button>
+  <button class="pv" id="lbp" aria-label="הקודמת">›</button>
+  <img id="lbi" alt=""><video id="lbv" controls playsinline style="display:none;max-width:100%;max-height:78vh;border-radius:10px;background:#000"></video><p id="lbc"></p>
+</div>
+
+<script>
+var EVENTS=[
+ {tag:'רגעים מהשטח', t:'עולים מבלים בספארי', p:[['sf1','יום כיף בספארי: פעילות לעולים, ילדים'],['sf2','יום כיף בספארי: הילדים במתקנים'],['sf3','יום כיף בספארי: רגע לפני העלייה']]},
+ {tag:'צעירים · חנוכה', t:'יריד הזדמנויות בדרום, באר שבע', p:[['bs5','חנוכה 2026: כ-350 צעירים מתוכניות הקליטה יצאו לדרום, ליריד הזדמנויות בבאר שבע (קליטה, מגורים, השכלה ותעסוקה). בערב המשיכו לניצנה, להדלקת נר שלישי עם צעירים נוספים'],['bs4','כ-350 צעירים מתוכניות הקליטה ביריד'],['bs1','ייעוץ בדוכן רשות הסטודנטים'],['bs3','צוות היחידה ביריד'],['bs2','שיחה עם צעירים ביריד'],['bs6','דוכן המשטרה ביריד'],['bs7','דוכן ייעוץ ותעסוקה ביריד']]},
+ {tag:'פרויקט דיגיטלי', t:'ALIYAPP: מחברים עולים למתנדבים', p:[['aliyapp-hero2','ALIYAPP: מחברים עולים למתנדבים','https://www.aliyapp.org/home'],['aliyapp-v2','באנר ALIYAPP ביריד עלייה'],['aliyapp-v3','קהילה לפני העלייה'],['aliyapp-v4','שנה טובה מ-ALIYAPP'],['aliyapp2','פורטל העלייה','https://www.aliyapp.org/']]},
+{tag:'קמפיין ופרויקט', t:'קמפוס איבים: הקמפיין', p:[['evim1','קמפוס איבים: הקמפיין באינסטגרם של הסוכנות, עם המשפיענית @jessisajew','https://www.instagram.com/reel/DeWfUyJDp93/?exln=cWlvZWY2OWRubXdz'],['vid/evim.mp4','הקמפיין מופיע גם באינסטגרם של הסוכנות באנגלית. תודה לאסיה, טליה, אשל, אלדד ולכל השותפים בשיווק, בלעדיכם זה לא היה קורה!','https://www.instagram.com/reel/DeWfUyJDp93/?vrfl=cWlvZWY2OWRubXdz']]},
+{tag:'ירידי עלייה וכנסים', t:'ירידי עלייה בעולם', p:[['fair-paris','יריד עלייה בפריז'],['fp-crowd','יריד העלייה בפריז: באולם היריד'],['fa-mic','יריד העלייה בארגנטינה'],['fa-crowd','יריד העלייה בארגנטינה: באולם היריד'],['fair-ru1','כנס באקו'],['baku','כנס באקו: המשתתפים'],['conf3','כנס באקו: צוות'],['fair-sa','יריד עלייה בדרום אפריקה'],['vid/fair-sa.mp4','סרטון: יריד עלייה בדרום אפריקה'],['vid/mini-expo.mp4','סרטון: מיני אקספו עלייה'],['vid/london.mp4','סרטון: יום העלייה בלונדון']]},
+{tag:'ילדים', t:'פעילויות וקהילה', p:[['kids1','ילדי עולים עם ילקוטים חדשים'],['kids2','חגיגה עם דגלים'],['kids3','ילדי עולים עם דגלי ישראל'],['kids4','ילדים עם דגלים'],['kids5','פעילות לילדי עולים']]},
+{tag:'תעסוקה', t:'יריד תעסוקה לעולים בחברות הייטק!', p:[['job3','יריד תעסוקה לעולים'],['vid/job-fair.mp4','סרטון: יריד תעסוקה'],['job8','דוכני שירותי תעסוקה'],['job2','שיחה ביריד'],['job1','מפגש עם חברת הייטק – Amdocs'],['job5','ביקור בחברת Taboola'],['job4','ביקור בחברת Intel'],['job7','ביקור בחברת Philips'],['job6','קורס אולפן למתכנתים']]},
+{tag:'עולים', t:'עולים מכל העולם!', p:[['wall1','עולים מכל העולם'],['wall2','עולים מכל העולם'],['wall3','עולים מכל העולם'],['wall4','עולים מכל העולם'],['wall5','עולים מכל העולם'],['wall6','עולים מכל העולם']]},
+ {tag:'צעירים', t:'האירוע השנתי של תוכניות הצעירים', p:[['annual1','על הבמה'],['annual2','דגלים מכל העולם'],['annual3','הקהל באירוע'],['annual4','דגלים מכל העולם, בשקיעה'],['annual5','ממשיכים את הסיפור: פיקניק בדשא']]},
+ {tag:'תוכנית', t:'נעלה', p:[['naale-g1','תלמידי נעלה עם דגל התוכנית'],['naale-g2','תלמידי נעלה בשדה התעופה']]},
+{tag:'פרויקט', t:'מבצע כנפי שחר – בני מנשה', p:[['mn2','קבלת פנים בנתב"ג: מעבר מתחת לקשת הבלונים'],['menashe-plane','ערן ואלמוג בטיסה עם עולי בני מנשה'],['menashe-mission','משלחת הקבלה: ברוכים הבאים הביתה'],['vid/mn-highlights.mp4','סרטון: סיכום פרויקט בני מנשה'],['vid/mn1.mp4','סרטון: העולים עוברים בשטיח האדום'],['mn3','הגעה לארץ'],['mn4','משפחה בקבלת הפנים'],['vid/mn2.mp4','סרטון: קבלת הפנים'],['mn7','קבלת פנים וקהל מנופף בדגלים'],['vid/mn3.mp4','סרטון: קשת הבלונים ודגלים'],['mn1','טקס קבלת הפנים באולם'],['mn5','העולים באולם עם דגלי ישראל'],['vid/mn4.mp4','סרטון: טקס קבלת הפנים'],['mn6','כובעים לבנים ודגלים'],['vid/mn5.mp4','סרטון: הכניסה לאולם'],['vid/mn6.mp4','סרטון: טקס קבלת הפנים באולם']]},
+ {tag:'תוכנית · תורמים ושותפים', t:'כנפיים: אירוע לחיילי מילואים בודדים', p:[['wings3','מול שלט כנפיים'],['wings1','שיחה'],['wings5','תצלום קבוצתי'],['wings2','באירוע'],['wings4','עם החיילים'],['vid/wings-v.mp4','סרטון: כנפיים'],['wings-cin2','אירוע כנפיים בקולנוע'],['vid/wings-n1.mp4','סרטון: שלט כנפיים'],['vid/wings-n2.mp4','סרטון: כנפיים באירוע'],['vid/wings-n3.mp4','סרטון: כנפיים באירוע'],['wingsx6','אימון עם אנגלה'],['wingsx7','פעילות בחוף הים'],['wingsx8','ערב שיחה והכרות'],['wingsx9','חיילים ביחד'],['wingsx11','טקס בוסתן החיילים העולים הבודדים'],['wingsx12','ביקור בבית הספר לעברית'],['wingsx13','אימון הגנה עצמית']]},
+ {tag:'תוכנית', t:'מלגות לחיילים עולים בבית הנשיא', p:[['pres1','בבית הנשיא'],['pres2','תצלום קבוצתי'],['wingsx10','בבית הנשיא']]},
+ {tag:'תוכנית', t:'חייל ליום אחד', p:[['soldier1','עולים ממרכז קליטה במדים'],['soldier2','בהרצאה']]},
+ 
+ {tag:'אולפנים', t:'סיום מחזור 154, אולפן עציון', p:[['ulpan1','על הבמה'],['ulpan2','באולם']]},
+ 
+ {tag:'צעירים', nb:1, t:'ימי כיף ופעילות בפארק', p:[['y-a_012p8','מעגל ריקודים בפארק'],['vid/park.mp4','סרטון: ריקודים ויום כיף בפארק']]},
+ {tag:'צעירים · ימי הכשרה', t:'עולים לצפון: 13 צעירים מעציון חיפה וברודצקי', p:[['north','בסיור בגליל']]},
+ {tag:'תוכנית', t:'טקס בת מצווה לבנות ממרכזי הקליטה', p:[['bat1','טקס בת מצווה לבנות ממרכזי הקליטה'],['bat2','הבנות והאמהות לפני הטקס'],['bat3','תצלום קבוצתי']]}
+];
+document.head.insertAdjacentHTML('beforeend','<style>.ev.feat{box-shadow:0 0 0 3px #1f6fd1,0 8px 24px rgba(31,111,209,.28)}.ev.feat .tag{color:#1f6fd1;font-weight:700}</style>');
+var grid=document.getElementById('grid');
+var FT=/כנפי שחר|^כנפיים/;
+FT=/כנפי שחר|^כנפיים|^פעילויות וקהילה|^יריד תעסוקה|^קמפוס איבים/;
+function rk(x){return /^קמפוס איבים/.test(x.t)?3:/^עולים מבלים בספארי|^יריד הזדמנויות בדרום|^ירידי עלייה בעולם/.test(x.t)?-1:(/^פעילויות וקהילה|^יריד תעסוקה|^האירוע השנתי/.test(x.t)?1:(FT.test(x.t)?2:0))}
+EVENTS.sort(function(a,b){return rk(b)-rk(a)});
+EVENTS.forEach(function(e,i){
+  var b=document.createElement('button'); b.className='ev'+(FT.test(e.t)?' feat':''); b.type='button'; b.dataset.i=i;
+  b.innerHTML='<div class="th"><img src="img/'+e.p[0][0]+'.jpg" alt="" decoding="async">'+(e.p.length>1&&!e.nb?'<span class="n">'+e.p.length+(e.p.some(function(q){return /\.mp4$/.test(q[0])})?' תמונות וסרטונים':' תמונות')+'</span>':'')+'</div><div class="tx"><div class="tag">'+e.tag+'</div><h3>'+e.t+'</h3></div>';
+  if(i>=6)b.classList.add('hid'); grid.appendChild(b);
+});
+var mg=document.createElement('button');mg.type='button';mg.className='more';mg.textContent='עוד תוכניות, אירועים ופרויקטים..';mg.onclick=function(){var o=grid.classList.toggle('open');mg.textContent=o?'פחות':'עוד תוכניות, אירועים ופרויקטים..';window.dispatchEvent(new Event('resize'));var t=o?grid.querySelector('.hid'):document.querySelector('.evh');if(t)setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:o?'start':'start'})},60)};grid.after(mg);
+var MOS=['bat1','bs5','bs4','bs2','fair-paris','fair-sa','volunteers','soldier1','conf2','baku','annual2','vid/summary-v9.mp4','soldier2','pres1','north','menashe-plane','wings4','conf3','pres2','wings2','st-n2','ulpan2','ulpan1','job','bs3','menashe-mission','st-n1','st-men2','x-n3b','wings3','annual1','bat2','bat3','bs1','shana','x-n2b','st-dance1','st-dance2','st-sa1','st-men1','x-dance3','x-dance4','x-dance5','x-men4','x-men5','x-men7','x-sa3','x-sa4','x-sa5','x-n1b','x-men3','x-men8','x-sa6','x-n5c','st-sa2','y-a_003p8','y-a_012p8','y-a_021p8','y-a_038p3','y-a_041p3','y-a_048p8','y-a_057p8','y-a_065p3','y-b_015p8','y-b_024p8','y-b_030p8','y-b_035p3','y-b_044p3','y-b_050p3','y-b_093p8','y-b_114p8','y-b_138p8','y-b_143p3','y-c_002p3','y-c_005p3','y-c_009p8','y-c_012p8','y-c_017p3','y-c_020p3','y-c_023p3','y-c_027p8','y-c_030p8','y-c_042p8','y-c_047p3','y-c_050p3','y-c_056p3','y-c_060p8','y-c_065p3','y-c_068p3','y-c_077p3','y-c_080p3','y-c_086p3','y-c_089p3','y-c_093p8','y-c_096p8','y-d_000p8','y-d_006p8','y-d_009p8','y-d_014p3','y-d_018p8','y-d_021p8','y-d_024p8','y-d_027p8','y-d_032p3','y-d_035p3','y-d_042p8','y-d_045p8','y-d_054p8','y-e_002p3','y-e_018p8','y-e_024p8','y-g_000p8','y-g_003p8','y-h_000p8','y-h_005p3'];
+var mo=document.getElementById('mosaic');
+MOS.forEach(function(n,i){var b=document.createElement('button');b.type='button';if(i>=27)b.className='hid';else if(i>=17)b.className='hm';if(/^vid\//.test(n)){b.className='vt';b.setAttribute('aria-label','הפעלת סרטון הסיכום');b.innerHTML='<img src="img/summary-poster.jpg" alt="">'}else b.innerHTML='<img src="img/'+n+'.jpg" alt="" onerror="this.parentNode.remove()">';b.onclick=function(){if(/^vid\//.test(n)){var d=document.createElement('div');d.className='vt playing';d.style.overflow='hidden';d.style.borderRadius='10px';d.style.background='#000';var v=document.createElement('video');v.src=n;v.poster='img/summary-poster.jpg';v.controls=true;v.autoplay=true;v.playsInline=true;v.style.cssText='width:100%;height:100%;object-fit:contain;display:block';d.appendChild(v);var hd=[];if(typeof mm!=='undefined')mm.style.display='none';[].slice.call(mo.children).forEach(function(c){if(c===b)return;if(c.getBoundingClientRect().height){hd.push(c);c.style.setProperty('display','none','important')}});v.addEventListener('ended',function(){d.replaceWith(b);mo.classList.remove('vplay','open');if(typeof mm!=='undefined'){mm.textContent='עוד רגעים מהשנה..';mm.style.display=''}hd.forEach(function(c){c.style.removeProperty('display')});window.dispatchEvent(new Event('resize'));mo.scrollIntoView({behavior:'smooth',block:'start'})});b.replaceWith(d);mo.classList.add('vplay');v.play&&v.play().catch(function(){});return}window.openLB(MOS.map(function(x){return [x,'']}),i)};mo.appendChild(b)});
+var mm=document.createElement('button');mm.type='button';mm.className='more';mm.textContent='עוד רגעים מהשנה..';mm.onclick=function(){var o=mo.classList.toggle('open');mm.textContent=o?'פחות':'עוד רגעים מהשנה..';window.dispatchEvent(new Event('resize'));var t=o?mo.querySelector('.hid'):mo;if(t)setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'})},60)};mo.after(mm);var mt=null;function mclr(){if(mt){clearTimeout(mt);mt=null}}mm.addEventListener('click',function(){mclr();if(mo.classList.contains('open')){mt=setTimeout(function(){mt=null;if(mo.classList.contains('open')){mo.classList.remove('open');mm.textContent='עוד רגעים מהשנה..';window.dispatchEvent(new Event('resize'));mo.scrollIntoView({behavior:'smooth',block:'start'})}},3000)}});mo.addEventListener('click',mclr);
+(function(){
+  var lb=document.getElementById('lb'), im=document.getElementById('lbi'), cp=document.getElementById('lbc'), list=[], idx=0;
+  var lv=document.getElementById('lbv');
+  function show(){var x=list[idx]; lv.pause(); if(/\.mp4$/.test(x[0])){im.style.display='none';lv.style.display='block';lv.preload='auto';lv.setAttribute('playsinline','');lv.setAttribute('webkit-playsinline','');lv.src=x[0]+'#t=0.1';lv.load()}else{lv.style.display='none';lv.removeAttribute('src');im.style.display='';im.src='img/'+x[0]+'.jpg'; im.alt=x[1];} var one=list.length<2;['lbn','lbp'].forEach(function(k){document.getElementById(k).style.display=one?'none':''});if(x[2]){cp.textContent=x[1]+' · ';var a=document.createElement('a');a.href=x[2];a.target='_blank';a.rel='noopener';a.textContent=x[2].replace(/^https?:\/\/(www\.)?/,'').split('/')[0]+' ↗';a.style.color='#7fd4ff';cp.appendChild(a)}else cp.textContent=x[1];}
+  function open(l,i){list=l; idx=i||0; show(); lb.classList.add('open'); document.getElementById('lbx').focus();}
+  function step(d){idx=(idx+d+list.length)%list.length; show();}
+  window.openLB=open;
+  grid.addEventListener('click',function(e){var b=e.target.closest('.ev'); if(b) open(EVENTS[+b.dataset.i].p,0);});
+  document.querySelector('.team').addEventListener('click',function(){open([['shana','צוות היחידה, ראש השנה']],0);});
+  document.getElementById('lbx').onclick=function(){lv.pause();lb.classList.remove('open')};
+  document.getElementById('lbn').onclick=function(){step(1)}; document.getElementById('lbp').onclick=function(){step(-1)};
+  lb.addEventListener('click',function(e){if(e.target===lb){lv.pause();lb.classList.remove('open')}});
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape'){lv.pause();lb.classList.remove('open')}
+    if(e.key==='ArrowLeft') step(1); if(e.key==='ArrowRight') step(-1);
+  });
+})();
+
+var MEDIA=[['m-tv2000','tv2000'],['m-ynet','ynet'],['m-jpclip','Jerusalem Post'],['m-fb','פייסבוק הסוכנות'],['m-ch13b','ערוץ 13'],['m-ch13a','ערוץ 13'],['m-maariv','מעריב'],['m-hidabroot','בחדרי חרדים']];
+function fill(id,list,cls){var el=document.getElementById(id);list.forEach(function(x,i){var b=document.createElement('button');b.type='button';b.dataset.i=i;
+ b.innerHTML=(cls==='w'?'<div class="c"><img src="img/'+x[1]+'.jpg" alt="" loading="lazy"></div><span>'+x[0]+'</span>':'<img src="img/'+x[0]+'.jpg" alt="'+x[1]+'" loading="lazy">');el.appendChild(b);});return el;}
+var MEDLINK=[['https://www.tv2000.co.il/article/66426','tv2000','למרות המלחמה: מעל 20 אלף עולים'],['https://www.ynet.co.il/judaism/article/hye2jfgjmg','ynet','78,605 עולים מאז 7 באוקטובר'],['https://www.jpost.com/aliyah/article-915690','Jerusalem Post','ראיון עם ערן ברקוביץ\', יחידת העלייה והקליטה'],['https://www.facebook.com/share/p/1ACTPNsQau/','הסוכנות היהודית','פוסט בפייסבוק'],['','חדשות 13, פותחים יום','משפחה מעבר לים, חיים חדשים: האתגר של העולים הצעירים'],['https://13tv.co.il/item/news/starting-the-day/season-02/articles/xpggg-905438925/','חדשות 13','לא ברחה מצרפת – בחרה בישראל'],['https://www.maariv.co.il/news/israel/article-1391014','מעריב','לא רק לנתניה: מאיפה מגיעים הכי הרבה עולים'],['https://www.bhol.co.il/news/1745254','בחדרי חרדים','גידול של 43% בעלייה מצרפת ו-33% מבריטניה']];
+var dEl=document.getElementById('media');
+MEDIA.forEach(function(x,i){var L=MEDLINK[i],w=document.createElement(L[0]?'a':'button');if(L[0]){w.href=L[0];w.target='_blank';w.rel='noopener'}else{w.type='button'}w.className='mc'+((!L[0]||i===3)?' nl':'');w.dataset.i=i;
+ w.innerHTML='<div class="c"><img src="img/'+x[0]+'.jpg" alt="" loading="lazy"></div><span><i>'+L[1]+'</i>'+L[2]+(L[0]?' ›':'')+'</span>';dEl.appendChild(w)});
+(function(){
+  var open=window.openLB;
+  dEl.addEventListener('click',function(e){var b=e.target.closest('button.mc'); if(b) open(MEDIA,+b.dataset.i);});
+})();
+</script>
+<script>(function(){var v=document.getElementById('mainv'),b=document.getElementById('playbig'),im=document.getElementById('endimg');if(!v||!b)return;var done=false;
+function finish(){if(done)return;done=true;try{v.pause()}catch(e){}im.classList.add('show');b.classList.remove('gone');b.classList.add('end')}
+function start(){if(done){done=false;v.currentTime=0}im.classList.remove('show');b.classList.add('gone');b.classList.remove('end');v.play()}
+b.onclick=start;
+v.addEventListener('play',function(){if(done){done=false;v.currentTime=0}im.classList.remove('show');b.classList.add('gone');b.classList.remove('end')});
+v.addEventListener('timeupdate',function(){if(v.duration&&v.duration-v.currentTime<0.45)finish()});
+v.addEventListener('ended',finish)})();</script>
+<script>(function(){function fit(el){if(el.classList.contains('vplay'))return;var kids=[].slice.call(el.children).filter(function(c){return !c.classList.contains('more')});kids.forEach(function(c){c.style.removeProperty('display')});var cols=getComputedStyle(el).gridTemplateColumns.split(' ').length;var vis=kids.filter(function(c){return c.offsetParent});var w=vis.reduce(function(a,c){return a+(c.classList.contains('vt')?(cols>=7?25:9):1)},0);var extra=w%cols;for(var i=0;i<extra;i++){vis[vis.length-1-i].style.display='none'}}function all(){fit(document.getElementById('mosaic'));fit(document.getElementById('grid'))}window.addEventListener('resize',all);window.addEventListener('load',all);document.addEventListener('click',function(e){if(e.target.classList&&e.target.classList.contains('more'))setTimeout(all,30)});all()})();</script>
+<script>document.addEventListener("play",function(e){document.querySelectorAll("video").forEach(function(v){if(v!==e.target)v.pause()})},true);</script>
+<script>(function(){var lb=document.getElementById('lb');if(!lb)return;var y=0,src='';document.addEventListener('click',function(e){if(lb.classList.contains('open'))return;var t=e.target;if(!t||!t.closest)return;src=t.closest('#mosaic')?'m':(t.closest('#grid')?'g':'o');y=window.pageYOffset||document.documentElement.scrollTop||0},true);new MutationObserver(function(){if(lb.classList.contains('open')||!src)return;var s=src;src='';setTimeout(function(){var seen=false;try{seen=localStorage.getItem('vseen')==='1'}catch(e){}var v=document.getElementById('mainv');if(s==='m'&&!seen&&v){v.scrollIntoView({behavior:'auto',block:'center'})}else{window.scrollTo(0,y)}},0)}).observe(lb,{attributes:true,attributeFilter:['class']})})();</script>
+<script>(function(){var g=document.getElementById('grid');if(!g)return;var t=null,lb=document.getElementById('lb');function clr(){if(t){clearTimeout(t);t=null}}function arm(){clr();if(!g.classList.contains('open'))return;t=setTimeout(function(){t=null;if(!g.classList.contains('open'))return;if(lb&&lb.classList.contains('open')){arm();return}var m=g.nextElementSibling;if(m&&m.classList.contains('more'))m.click();var v=document.getElementById('mainv');if(v)setTimeout(function(){v.scrollIntoView({behavior:'smooth',block:'center'})},120)},60000)}new MutationObserver(arm).observe(g,{attributes:true,attributeFilter:['class']});['click','touchstart','scroll','pointermove'].forEach(function(e){window.addEventListener(e,function(){if(t)arm()},{passive:true,capture:true})})})();</script>
+<style>p.fc>span:nth-child(2n){display:block!important}p.fc>span:nth-child(2n)>span{display:inline!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important;text-align:center!important;width:auto!important}p.fc>span{text-align:center!important;justify-content:center!important}</style>
+<button type="button" id="tovid" class="tovid" aria-label="חזרה לסרטון">▶ צפו בסרטון</button>
+<script>(function(){var v=document.getElementById('mainv'),t=document.getElementById('tovid');if(!v||!t||!window.IntersectionObserver)return;var away=true,busy=0,seen=false;try{seen=localStorage.getItem('vseen')==='1'}catch(e){}
+function mark(){if(seen)return;seen=true;try{localStorage.setItem('vseen','1')}catch(e){}upd()}
+v.addEventListener('play',mark);
+function upd(){t.classList.toggle('show',!seen&&(thx||(away&&busy===0)))}var thx=false;var th=document.querySelector('.thanks');if(th)new IntersectionObserver(function(en){thx=en[0].isIntersecting;upd()},{threshold:0.3}).observe(th);
+new IntersectionObserver(function(en){away=!en[0].isIntersecting;upd()},{threshold:0.15}).observe(v);
+['mosaic','grid'].forEach(function(id){var el=document.getElementById(id);if(!el)return;var on=false;new IntersectionObserver(function(en){var n=en[0].isIntersecting;if(n!==on){on=n;busy+=n?1:-1;upd()}},{threshold:0}).observe(el)});t.onclick=function(){v.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){var b=document.getElementById('playbig');if(b&&!b.classList.contains('gone'))b.click()},500)}})();</script>
+<script>(function(){var cur=null;function mob(){try{return matchMedia('(max-width:700px)').matches}catch(e){return false}}document.addEventListener('play',function(e){var v=e.target;if(!v||v.tagName!=='VIDEO'||v.id==='lbv'||!mob())return;cur=v;try{if(v.requestFullscreen){var p=v.requestFullscreen();if(p&&p.catch)p.catch(function(){})}else if(v.webkitEnterFullscreen){v.webkitEnterFullscreen()}else if(v.webkitRequestFullscreen){v.webkitRequestFullscreen()}}catch(x){}},true);function back(){if(cur){try{cur.pause()}catch(x){}cur=null}}document.addEventListener('fullscreenchange',function(){if(!document.fullscreenElement)back()});document.addEventListener('webkitfullscreenchange',function(){if(!document.webkitFullscreenElement)back()});document.addEventListener('webkitendfullscreen',back,true)})();</script>
+<style>.lbplay{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M16 8L56 32 16 56z' fill='%23fff' stroke='%23fff' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;filter:drop-shadow(0 3px 10px rgba(0,0,0,.6));box-shadow:none;display:none;z-index:3;border:0;cursor:pointer}.lbplay.on{display:block}</style><script>(function(){var lb=document.getElementById('lb'),lv=document.getElementById('lbv');if(!lb||!lv)return;var b=document.createElement('button');b.type='button';b.className='lbplay';b.setAttribute('aria-label','הפעלת סרטון');lb.appendChild(b);function u(){b.classList.toggle('on',lv.style.display==='block'&&lv.paused&&!lv.seeking)}['play','pause','ended','loadeddata','canplay','seeked','emptied'].forEach(function(e){lv.addEventListener(e,u)});new MutationObserver(u).observe(lv,{attributes:true,attributeFilter:['style','src']});b.onclick=function(e){e.stopPropagation();lv.play();b.classList.remove('on')};u()})();</script>
+</body>
+</html>
